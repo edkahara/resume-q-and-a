@@ -8,7 +8,7 @@ export default function Home() {
           Edward Njoroge Kahara
         </h1>
         <a
-          href="https://drive.google.com/file/d/1I_I3v9vI3Z1OTwfQuwmksIxUGIpf5sa3/view?usp=sharing"
+          href="https://drive.google.com/file/d/1BDTtGgD6--ULUFHRUPTpwVj1OX01VCEz/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
           className="w-fit font-medium underline underline-offset-4"
